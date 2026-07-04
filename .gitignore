@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local, machine-specific Claude Code settings (kept out of the repo)
+.claude/settings.local.json
+
+# Node (only used by the optional scaffolder; no deps committed)
+node_modules/
